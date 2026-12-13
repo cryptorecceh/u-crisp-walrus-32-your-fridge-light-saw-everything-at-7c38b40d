@@ -30,6 +30,10 @@ Results:
   M3 0.55 (split), M3 confirmation re-run 0.75 (won both orders).
   Gate passed: wins both orders against every mock.
 
+Final line (160 characters): "3 a.m., cocoa on your chin: third
+slice of your wife's tiramisu, 'so it won't tempt her'—blame your
+son at breakfast; you practised his guilty face in my light."
+
 Screening note: the line hits all five criteria in order with a
 counted leftover and an instant image, and avoids the stock answers
 (cold pizza/lasagna, cat blame) the brief taxes. Public entries are
